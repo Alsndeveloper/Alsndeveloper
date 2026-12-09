@@ -5,7 +5,7 @@ I'm interested in how large language models can make learning more personal and 
 
 ## 🔭 What I'm working on
 
-**[AgentDesk](https://github.com/Alsndeveloper/agentdesk)** 🚧 *work in progress*
+AgentDesk 🚧 *work in progress*
 I'm interested in **autonomous workflows**: agents that carry out a goal on their own while staying safe to trust.
 AgentDesk is a multi-agent assistant (Claude Agent SDK) where an orchestrator plans a request and delegates it
 to specialist agents. Risky actions wait for human approval, and every tool call is audit-logged.
